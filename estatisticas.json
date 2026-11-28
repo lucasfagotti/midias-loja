@@ -34,13 +34,20 @@
   "2026-11-27": 18,
   "2026-11-28": 18
  },
- "atualizado": "2026-11-28T18:44",
+ "atualizado": "2026-11-28T19:44",
  "seguidores": 18,
- "seguindo": 25,
- "posts": 38,
+ "seguindo": 24,
+ "posts": 39,
  "alcance_hoje": 12,
  "visitas_hoje": 1,
  "recentes": [
+  {
+   "id": "18036667871884702",
+   "tipo": "VIDEO",
+   "quando": "2026-11-28T22:25",
+   "titulo": "Pare de queimar dinheiro no Shopee Ads. Ads acelera o que já funciona, não conserta anúnci",
+   "link": "https://www.instagram.com/reel/DgTUpqfO9mX/"
+  },
   {
    "id": "18384499927209679",
    "tipo": "CAROUSEL_ALBUM",
@@ -117,13 +124,6 @@
    "quando": "2026-11-17T15:24",
    "titulo": "Preço não é chute.",
    "link": "https://www.instagram.com/p/Df2PxUclLnB/"
-  },
-  {
-   "id": "18160572622450938",
-   "tipo": "VIDEO",
-   "quando": "2026-11-16T22:15",
-   "titulo": "3 erros de preço que quebram loja na Shopee. Preço não é chute.",
-   "link": "https://www.instagram.com/reel/Df0Z8vUlCMo/"
   }
  ]
 }
