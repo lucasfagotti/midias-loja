@@ -35,13 +35,20 @@
   "2026-11-28": 18,
   "2026-11-29": 18
  },
- "atualizado": "2026-11-29T17:44",
+ "atualizado": "2026-11-29T19:52",
  "seguidores": 18,
- "seguindo": 23,
- "posts": 39,
+ "seguindo": 24,
+ "posts": 40,
  "alcance_hoje": 26,
  "visitas_hoje": 1,
  "recentes": [
+  {
+   "id": "18173979625469623",
+   "tipo": "VIDEO",
+   "quando": "2026-11-29T22:52",
+   "titulo": "Visitas subindo e vendas caindo? O problema não é tráfego. Antes de gastar mais com Ads, d",
+   "link": "https://www.instagram.com/reel/DgV8cZsg_z8/"
+  },
   {
    "id": "18036667871884702",
    "tipo": "VIDEO",
@@ -118,13 +125,6 @@
    "quando": "2026-11-18T22:05",
    "titulo": "Quem vende bem na data começa antes. O Calendário Comercial 2027 traz trinta e duas datas ",
    "link": "https://www.instagram.com/reel/Df5iY2zCkF-/"
-  },
-  {
-   "id": "18132100858867701",
-   "tipo": "CAROUSEL_ALBUM",
-   "quando": "2026-11-17T15:24",
-   "titulo": "Preço não é chute.",
-   "link": "https://www.instagram.com/p/Df2PxUclLnB/"
   }
  ]
 }
