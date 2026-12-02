@@ -38,13 +38,20 @@
   "2026-12-01": 18,
   "2026-12-02": 17
  },
- "atualizado": "2026-12-02T18:04",
+ "atualizado": "2026-12-02T19:05",
  "seguidores": 17,
  "seguindo": 24,
- "posts": 42,
+ "posts": 43,
  "alcance_hoje": 14,
  "visitas_hoje": 1,
  "recentes": [
+  {
+   "id": "18140062310493815",
+   "tipo": "VIDEO",
+   "quando": "2026-12-02T22:05",
+   "titulo": "Qual é a nota da sua loja de 0 a 10? Faça a auditoria da sua loja sozinho em uma tarde.",
+   "link": "https://www.instagram.com/reel/DgdldnEIknd/"
+  },
   {
    "id": "17918850591516923",
    "tipo": "VIDEO",
@@ -121,13 +128,6 @@
    "quando": "2026-11-21T15:14",
    "titulo": "Quem vende bem na data começa antes. 32 datas de 2027 para moda e calçados, com quando pre",
    "link": "https://www.instagram.com/p/DgAhztJHDTc/"
-  },
-  {
-   "id": "18184363852429671",
-   "tipo": "VIDEO",
-   "quando": "2026-11-20T22:15",
-   "titulo": "Seu produto de R$ 80 paga MAIS taxa que um de R$ 79,90. Alguns centavos fazem você perder ",
-   "link": "https://www.instagram.com/reel/Df-tDakAKBG/"
   }
  ]
 }
