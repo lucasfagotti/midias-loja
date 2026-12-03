@@ -39,13 +39,20 @@
   "2026-12-02": 17,
   "2026-12-03": 17
  },
- "atualizado": "2026-12-03T19:04",
+ "atualizado": "2026-12-03T20:04",
  "seguidores": 17,
  "seguindo": 24,
- "posts": 43,
+ "posts": 44,
  "alcance_hoje": 14,
  "visitas_hoje": 1,
  "recentes": [
+  {
+   "id": "18002934297441809",
+   "tipo": "VIDEO",
+   "quando": "2026-12-03T22:24",
+   "titulo": "Uma auditoria da sua loja, entregue em PDF. Quer que um especialista audite a sua loja sem",
+   "link": "https://www.instagram.com/reel/DggMg_rtDSa/"
+  },
   {
    "id": "18140062310493815",
    "tipo": "VIDEO",
@@ -122,13 +129,6 @@
    "quando": "2026-11-22T22:25",
    "titulo": "Markup 2x na Shopee é prejuízo disfarçado. Vender muito com preço errado é trabalhar de gr",
    "link": "https://www.instagram.com/reel/DgD31DNAVQK/"
-  },
-  {
-   "id": "17883345876545979",
-   "tipo": "CAROUSEL_ALBUM",
-   "quando": "2026-11-21T15:14",
-   "titulo": "Quem vende bem na data começa antes. 32 datas de 2027 para moda e calçados, com quando pre",
-   "link": "https://www.instagram.com/p/DgAhztJHDTc/"
   }
  ]
 }
