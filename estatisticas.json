@@ -40,13 +40,20 @@
   "2026-12-03": 17,
   "2026-12-04": 17
  },
- "atualizado": "2026-12-04T19:04",
+ "atualizado": "2026-12-04T20:04",
  "seguidores": 17,
  "seguindo": 24,
- "posts": 44,
+ "posts": 45,
  "alcance_hoje": 10,
  "visitas_hoje": 0,
  "recentes": [
+  {
+   "id": "17917166799603500",
+   "tipo": "VIDEO",
+   "quando": "2026-12-04T22:25",
+   "titulo": "As 9 áreas que decidem se a sua loja vende. A ordem importa: de nada adianta trazer visita",
+   "link": "https://www.instagram.com/reel/DgixZu9P1st/"
+  },
   {
    "id": "18002934297441809",
    "tipo": "VIDEO",
@@ -123,13 +130,6 @@
    "quando": "2026-11-23T22:05",
    "titulo": "Estoque parado não é patrimônio. É prejuízo.. Mercadoria paga na prateleira perde valor to",
    "link": "https://www.instagram.com/reel/DgGaWACjMFX/"
-  },
-  {
-   "id": "17958065736335922",
-   "tipo": "VIDEO",
-   "quando": "2026-11-22T22:25",
-   "titulo": "Markup 2x na Shopee é prejuízo disfarçado. Vender muito com preço errado é trabalhar de gr",
-   "link": "https://www.instagram.com/reel/DgD31DNAVQK/"
   }
  ]
 }
