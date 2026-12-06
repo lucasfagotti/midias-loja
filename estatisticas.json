@@ -41,13 +41,20 @@
   "2026-12-04": 17,
   "2026-12-05": 17
  },
- "atualizado": "2026-12-05T15:58",
+ "atualizado": "2026-12-05T21:54",
  "seguidores": 17,
  "seguindo": 24,
- "posts": 45,
+ "posts": 46,
  "alcance_hoje": 12,
  "visitas_hoje": 0,
  "recentes": [
+  {
+   "id": "18045135977894341",
+   "tipo": "VIDEO",
+   "quando": "2026-12-06T00:53",
+   "titulo": "Quanto você precisa faturar para não ter prejuízo? Faturou R$ 25 mil e lucrou quanto? Sem ",
+   "link": "https://www.instagram.com/reel/DglnG-6pJD7/"
+  },
   {
    "id": "17917166799603500",
    "tipo": "VIDEO",
@@ -124,13 +131,6 @@
    "quando": "2026-11-24T22:24",
    "titulo": "Instagram da loja parado de novo? Não é falta de produto, é falta de conteúdo pronto pra p",
    "link": "https://www.instagram.com/reel/DgJBXPhE1th/"
-  },
-  {
-   "id": "17939671863409612",
-   "tipo": "VIDEO",
-   "quando": "2026-11-23T22:05",
-   "titulo": "Estoque parado não é patrimônio. É prejuízo.. Mercadoria paga na prateleira perde valor to",
-   "link": "https://www.instagram.com/reel/DgGaWACjMFX/"
   }
  ]
 }
