@@ -43,13 +43,20 @@
   "2026-12-06": 17,
   "2026-12-07": 17
  },
- "atualizado": "2026-12-07T12:04",
+ "atualizado": "2026-12-07T13:04",
  "seguidores": 17,
  "seguindo": 24,
- "posts": 47,
+ "posts": 48,
  "alcance_hoje": 10,
  "visitas_hoje": 0,
  "recentes": [
+  {
+   "id": "17947995039369385",
+   "tipo": "CAROUSEL_ALBUM",
+   "quando": "2026-12-07T15:25",
+   "titulo": "Os 4 produtos com desconto: calculadora de markup, guia Shopee, auto-auditoria, planilha f",
+   "link": "https://www.instagram.com/p/DgpvsAblCA_/"
+  },
   {
    "id": "17876292828641894",
    "tipo": "CAROUSEL_ALBUM",
@@ -126,13 +133,6 @@
    "quando": "2026-11-26T23:54",
    "titulo": "As 9 fotos do anúncio que vende. A primeira foto decide o clique, as outras decidem a comp",
    "link": "https://www.instagram.com/reel/DgOVNeSiReI/"
-  },
-  {
-   "id": "18067624832523336",
-   "tipo": "VIDEO",
-   "quando": "2026-11-25T22:25",
-   "titulo": "Por que ninguém encontra o seu produto na Shopee. O comprador busca palavras, não adjetivo",
-   "link": "https://www.instagram.com/reel/DgLmL9FzRef/"
   }
  ]
 }
